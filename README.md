@@ -4,6 +4,10 @@
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b).
 
+One fill-in prompt formula plus one filled example, under 120
+words. Run `python3 main.py`; it prints the entry and writes
+`entry.txt` to `/output` when the harness provides it.
+
 ## License
 
 MIT
